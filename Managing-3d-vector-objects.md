@@ -11,7 +11,7 @@ Basically, 3d vector objects in G'MIC can be generated from one of these sources
 For now, there are very few file formats storing 3d vector objects that G'MIC is capable of loading/saving:
 
 * <tt>.off</tt> files: this is the format used by [Geomview](http://people.sc.fsu.edu/~jburkardt/data/off/off.html), a simple 3d object viewer available for Linux. This format stores the object data (vertices, primitives, colors..) as simple ascii text. This format is not able to store textured primitives, nor image sprites.
-* <tt>.cimg\[z\]</tt> files: this is the native image format defined by [the CImg Library](http://cimg.sourceforge.net) that underlies G'MIC, to store generic image data, including 3d vector objects.
+* <tt>.cimg\[z\]</tt> files: this is the native image format defined by [the CImg Library](http://cimg.eu) that underlies G'MIC, to store generic image data, including 3d vector objects.
 
 A support for the most common <tt>.obj</tt> file format is planned in the future.
 Here is a simple example of loading a 3d vector object, and displaying it with the command line tool *gmic* of G'MIC:
@@ -50,7 +50,7 @@ $ gmic lena.bmp -r2dy 128 -blur 2 -elevation3d 0.2
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 <center>
-[[img src="wiki_3dobjects1.jpg"]]
+![](http://gmic.eu/img_wiki/wiki_3dobjects1.jpg)
 *Example of 3d object, obtained as an elevation of a regular 2d color image.*
 </center>
 
@@ -71,7 +71,7 @@ $ gmic -torus3d 100,20 -sphere3d 30 -+3d
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 <center>
-[[img src="wiki_3dobjects2.jpg"]]
+![](http://gmic.eu/img_wiki/wiki_3dobjects2.jpg)
 *Example of 3d object, generated from scratch by using G'MIC commands.*
 </center>
 
@@ -220,7 +220,7 @@ and then
 
 will generate this object:
 
-[[img src=3d_from_scratch.jpg]]
+![](http://gmic.eu/img_wiki/3d_from_scratch.jpg)
 
 Note that the command below would generate almost the same 3d object, and is definitely more comprehensive and easy to code:
 
