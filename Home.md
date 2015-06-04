@@ -1,4 +1,4 @@
-![Logo](http://gmic.eu.net/img/logo4.jpg)
+![Logo](http://gmic.eu/img/logo4.jpg)
 
 ## __INTRODUCTION__
 
@@ -6,9 +6,9 @@ G'MIC is an open and full-featured framework for image processing, providing sev
 
 G'MIC provides a serious tool for image processing along with flexibility for creative applications.  It has a very lightweight core that is mature code and comes with a complete set of manipulation and filter commands which operate on a stack of images.
 
-There is a [FAQ] page, and a [Jargon] page you may find useful.
+There is a [[FAQ]] page, and a [[Jargon]] page you may find useful.
 
-[TOC]
+
 
 __BACKGROUND__
 
