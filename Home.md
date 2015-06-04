@@ -1,4 +1,4 @@
-![Logo](http://gmic.eu/img/logo4.jpg)
+![Logo](img/logo4.jpg)
 
 ## __INTRODUCTION__
 
