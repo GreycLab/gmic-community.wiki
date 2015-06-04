@@ -1,4 +1,6 @@
 ![Logo](img/logo4.jpg)
+![](https://github.com/github/gmic-minimal/blob/master/img/logo4.jpg)
+
 
 ## __INTRODUCTION__
 
