@@ -20,7 +20,6 @@ The discussion referenced here focused on mid-field distance estimation using pa
 ## Related GMIC Commands
 
 ~~~~
-:::perl
 -displacement[dest_image] [source_image], smoothness 0.1, precision 5, scales auto, max iteration 10000, is_backward true
 ~~~~
 
@@ -43,7 +42,6 @@ confused by specular highlights|requires images to have close image intensities
 works well with smaller displacements|doesn't allow for discontinuities at edges
 
 ~~~~
-:::perl
 -phase_correlation[dest_image,source_image]
 ~~~~
 
