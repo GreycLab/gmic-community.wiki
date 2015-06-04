@@ -10,9 +10,11 @@ There is a [[FAQ]] page, and a [[Jargon]] page you may find useful.
 
 __BACKGROUND__
 
-Built by [scientists](https://tschumperle.users.greyc.fr/softwares.php) to implement novel and complex image processing algorithms via its compact, extensible script language, it has a large library of useful algorithms for many applications.  In addition it includes research software for technical papers and many contributed scripts.  It has an active and friendly user-group on [flickr](http://www.flickr.com/groups/gmic/discuss/) and is closely aligned with GIMP due to its [plugin](http://registry.gimp.org/node/13469).|![](http://gmic.eu/img/gmicky_small.jpg)
+Built by [scientists](https://tschumperle.users.greyc.fr/softwares.php) to implement novel and complex image processing algorithms via its compact, extensible script language, it has a large library of useful algorithms for many applications.  In addition it includes research software for technical papers and many contributed scripts.  It has an active and friendly user-group on [flickr](http://www.flickr.com/groups/gmic/discuss/) and is closely aligned with GIMP due to its [plugin](http://registry.gimp.org/node/13469).
 
-The mathematical and transform engine of GMIC operates on CIMG data, usually in-memory, double-precision arrays.  It is optimised for 2d and 3d operations including animations and interactivity, it has functions for text handling, linear algebra, programming logic and other utilities.
+![](http://gmic.eu/img/gmicky_small.jpg)
+
+The mathematical and transform engine of G'MIC operates on [CImg](http://cimg.eu) data, usually in-memory, double-precision arrays.  It is optimised for 2d and 3d operations including animations and interactivity, it has functions for text handling, linear algebra, programming logic and other utilities.
 
 It is very strong on multi-spectral images and tensor fields as it was built primarily for PDE work, e.g. de-noising of 3d+time medical imaging including diffusion tensor.  Because the Transforms and functions work on dense arrays it is not so strong with larger than memory images or algorithms involving sparsity e.g. in patch-space.
 
