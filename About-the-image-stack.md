@@ -9,7 +9,7 @@ For example, if 3 images A, B and C are loaded:
 It creates a stack that you can picture like that:
 
 <center>
-[[img src="i_1.png"]]
+[](http://gmic.eu/img_wiki/i_1.png)
 </center>
 
 You can refer to A as image [0] or image [-3], B as [1] or [-2] and C as [2] or [-1]. So both commands below do exactly the same thing, they display B:
@@ -27,7 +27,7 @@ If, in your command line, you add an instruction using a single dash, it replace
 And they would modified the stack as shown below:
 
 <center>
-[[img src="dash1.png"]]
+[](http://gmic.eu/img_wiki/dash1.png)
 </center>
 
 As you can see, the image A is still [0], but not [-3] anymore, it has become [-5].
@@ -43,7 +43,7 @@ So commands below:
 would modify the stack as below:
 
 <center>
-[[img src="dashdash.png"]]
+[](http://gmic.eu/img_wiki/dashdash.png)
 </center>
 
 ### 4.Stack order matters, not invoking order
