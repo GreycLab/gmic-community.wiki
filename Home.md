@@ -14,7 +14,7 @@ __BACKGROUND__
 
 .|.
 ---|---
-Built by [scientists](https://tschumperle.users.greyc.fr/softwares.php) to implement novel and complex image processing algorithms via its compact, extensible script language, it has a large library of useful algorithms for many applications.  In addition it includes research software for technical papers and many contributed scripts.  It has an active and friendly user-group on [flickr](http://www.flickr.com/groups/gmic/discuss/) and is closely aligned with GIMP due to its [plugin](http://registry.gimp.org/node/13469).|[[img src="http://gmic.sourceforge.net/img/gmicky_small.jpg" alt=gmicky]]
+Built by [scientists](https://tschumperle.users.greyc.fr/softwares.php) to implement novel and complex image processing algorithms via its compact, extensible script language, it has a large library of useful algorithms for many applications.  In addition it includes research software for technical papers and many contributed scripts.  It has an active and friendly user-group on [flickr](http://www.flickr.com/groups/gmic/discuss/) and is closely aligned with GIMP due to its [plugin](http://registry.gimp.org/node/13469).|![](http://gmic.eu/img/gmicky_small.jpg)
 
 The mathematical and transform engine of GMIC operates on CIMG data, usually in-memory, double-precision arrays.  It is optimised for 2d and 3d operations including animations and interactivity, it has functions for text handling, linear algebra, programming logic and other utilities.
 
@@ -33,42 +33,42 @@ It reads the usual file formats ** can can be incorporated in batch scripts, or 
 
 ### G'MIC script language
 
-* [What does the G'MIC language look like?]
-* [About the image stack]
-* [Images and formats]
-* [Custom commands]
-* [Using commands arguments and variables]
-* [Managing 3d vector objects]
-* [Multi threading commands]
-* [Tips and curiosities]
-* [Processing many files]
+* [[What does the G'MIC language look like?]]
+* [[About the image stack]]
+* [[Images and formats]]
+* [[Custom commands]]
+* [[Using commands arguments and variables]]
+* [[Managing 3d vector objects]]
+* [[Multi threading commands]]
+* [[Tips and curiosities]]
+* [[Processing many files]]
 
 ### Interface: command line tool 'gmic'
 
-* [Introduction to the G'MIC command line tool 'gmic']
+* [[Introduction to the G'MIC command line tool 'gmic']]
 
 ### Interface: plug-in for GIMP
 
-* [The command line behind the Gimp plug-in]
-* [How to create a custom filter in the G’mic plug-in]
-* [Making better custom filters]
+* [[The command line behind the Gimp plug-in]]
+* [[How to create a custom filter in the G’mic plug-in]]
+* [[Making better custom filters]]
 
 ### Interface: C++ library
-* [G'MIC as a C++ 32bit float image processing library]
+* [[G'MIC as a C++ 32bit float image processing library]]
 
 ### Other integration
-* [G'MIC in Nautilus]
+* [[G'MIC in Nautilus]]
 
 ### Applications
 
-* [Developing raw images with G'MIC]
-* [COMMANDS inpaint and inpaint_flow]
+* [[Developing raw images with G'MIC]]
+* [[COMMANDS inpaint and inpaint_flow]]
 
 ## 2. Artistic & filter tutorials
 
-* [TKs Animated Objects]
-* [2D to 3D image conversion]
+* [[TKs Animated Objects]]
+* [[2D to 3D image conversion]]
 
 ## 3. Other languages
 
-* [Wiki pages in French.](https://sourceforge.net/p/gmic/wiki/Home_fr)
+* [[Wiki pages in French.]]
