@@ -10,7 +10,6 @@ There is a [[FAQ]] page, and a [[Jargon]] page you may find useful.
 
 __BACKGROUND__
 
----|---
 Built by [scientists](https://tschumperle.users.greyc.fr/softwares.php) to implement novel and complex image processing algorithms via its compact, extensible script language, it has a large library of useful algorithms for many applications.  In addition it includes research software for technical papers and many contributed scripts.  It has an active and friendly user-group on [flickr](http://www.flickr.com/groups/gmic/discuss/) and is closely aligned with GIMP due to its [plugin](http://registry.gimp.org/node/13469).|![](http://gmic.eu/img/gmicky_small.jpg)
 
 The mathematical and transform engine of GMIC operates on CIMG data, usually in-memory, double-precision arrays.  It is optimised for 2d and 3d operations including animations and interactivity, it has functions for text handling, linear algebra, programming logic and other utilities.
