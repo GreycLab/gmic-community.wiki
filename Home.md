@@ -1,10 +1,10 @@
 ![Logo](http://gmic.eu/img/logo4.jpg)
 
-## __INTRODUCTION__
+## INTRODUCTION
 
 [G'MIC](http://gmic.eu) is an open and full-featured framework for image processing, providing several different user interfaces to convert/manipulate/filter/visualize generic image datasets, from 1d scalar signals to 3d+t sequences of multi-spectral volumetric images.
 
-G'MIC provides a serious tool for image processing along with flexibility for creative applications.  It has a very lightweight core that is mature code and comes with a complete set of manipulation and filter commands which operate on a stack of images.
+[G'MIC](http://gmic.eu) provides a serious tool for image processing along with flexibility for creative applications.  It has a very lightweight core that is mature code and comes with a complete set of manipulation and filter commands which operate on a stack of images.
 
 There is a [[FAQ]] page, and a [[Jargon]] page you may find useful.
 
@@ -14,7 +14,7 @@ Built by [scientists](https://tschumperle.users.greyc.fr/softwares.php) to imple
 
 ![](http://gmic.eu/img/gmicky_small.jpg)
 
-The mathematical and transform engine of G'MIC operates on [CImg](http://cimg.eu) data, usually in-memory, double-precision arrays.  It is optimised for 2d and 3d operations including animations and interactivity, it has functions for text handling, linear algebra, programming logic and other utilities.
+The mathematical and transform engine of [G'MIC](http://gmic.eu) operates on [CImg](http://cimg.eu) data, usually in-memory, double-precision arrays.  It is optimised for 2d and 3d operations including animations and interactivity, it has functions for text handling, linear algebra, programming logic and other utilities.
 
 It is very strong on multi-spectral images and tensor fields as it was built primarily for PDE work, e.g. de-noising of 3d+time medical imaging including diffusion tensor.  Because the Transforms and functions work on dense arrays it is not so strong with larger than memory images or algorithms involving sparsity e.g. in patch-space.
 
