@@ -5,7 +5,7 @@
 * Extending functionality
 
 ##Documentation of Core Functions
-For documentation of CImg template library which is distributed as a single header file in C++ read the source files which contain this [Doxygen Formatted Reference](http://cimg.sourceforge.net/reference/structcimg__library_1_1CImg.html#details) documentation.
+For documentation of CImg template library which is distributed as a single header file in C++ read the source files which contain this [Doxygen Formatted Reference - The Link is Broken](http://cimg.sourceforge.net/reference/structcimg__library_1_1CImg.html#details) documentation.
 
 ##Optimising Code
 Sequences of G'MIC commands are interpreted and may call other commands but eventually will result in low-level calls to CImg functions that implement basic built-in algorithms.  The main reason to look at the CImg library is because it is more granular, for example the CImg C++ function "FFT" is polymorphic:
