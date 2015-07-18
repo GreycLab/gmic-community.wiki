@@ -42,11 +42,12 @@ post-blur tensors after calculating structure tensor
 
 * Spatial Precision (dl)
 
-internal to PDE solver ?
+The step size in the Line Integral Convolution.
 
 * Angular Precision (da)
 
-internal to PDE solver ?
+The step size of the angular resolution the Tensor Field is decomposed into.
+The lower the value the more anistropic the effect.
 
 * Value Precision (prec)
 
@@ -54,7 +55,7 @@ internal to PDE solver ?
 
 * Interpolation {Nearest neighbor, Linear, Runge-Kutta}
 
-internal to PDE solver ?
+Method used to compute the Line Integral.
 
 * Fast Approximation {0, 1}
 
