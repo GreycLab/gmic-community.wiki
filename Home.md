@@ -69,4 +69,4 @@ It reads the usual file formats ** can can be incorporated in batch scripts, or 
 
 ## 3. Other languages
 
-* [[Wiki pages in French.]]
+* [Wiki pages in French.](https://github.com/dtschump/gmic-community/wiki/Home_fr)
