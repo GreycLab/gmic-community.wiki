@@ -1,8 +1,8 @@
-List of Authors whose scripts have Help pages associated with them so far.  This is an ever expanding project began on 8 February, 2016.  If something is missing, it may not have been gotten to yet.
+List of terms used in the Help Files which may be unknown to the reader, or have different meanings when used in a discussion relating to computer images, vs. use in every day society.  Any word, term, expression, or phrase used in any help file which is ambiguous, technical, or obscure should be listed herein.  This is an ever expanding project began on 8 February, 2016.  If something is missing, it may not have been gotten to yet.
 
 ##A
 
-* [Link Target](https://github.com/dtschump/gmic-community/wiki/Help-Glossary#RGB)
+
 
 ##B
 
