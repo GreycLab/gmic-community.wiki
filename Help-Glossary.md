@@ -2,6 +2,8 @@ List of Authors whose scripts have Help pages associated with them so far.  This
 
 ##A
 
+* [[Link Target|Help-Glossary#RGB]]
+
 ##B
 
 ##C
