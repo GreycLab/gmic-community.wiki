@@ -8,7 +8,7 @@ G'MIC GIMP Help: garagecoder's Wiremap (gcd_wiremap)
 Delete this line and all text above it.  
 **Note:** General information applicable to all help files can be found at the end of this page.
 ## Overview
-This section should contain a brief summary of what the script's intended function is.  There should be no non-layman-terminology used here unless absolutely required.  If such terminology is used, make sure the term is explained in layman's-terms in the glossary page.
+This section should contain a brief summary of what the script's intended function is.  There should be no non-layman-terminology used here unless absolutely required.  If such terminology is used, make sure the term is explained in layman's-terms in the [glossary page](https://github.com/dtschump/gmic-community/wiki/Help-Glossary).
 
 This image should be replaced with an image showing the controls for the script, as it appears in the Gimp's G'MIC plugin.  The image should be present in the git repository for the GMIC-GIMP plugin, or in some other location which is permanent.  Locations such as tumblr, imageshack, and other such sites (including deviantart) can be cleaned out periodically, or the account in question closed.  This would cause the loss of the image in question.  The image link must appear on a line of it's own, with a blank line both before, and after it.
 
@@ -46,6 +46,12 @@ Valid Input/Output Settings:
 
 ##Output Details
 This section is identical in form and function to the Input Details section defined above, except that it applies to Output modes of G'MIC GIMP.
+
+## Command String
+This section needs not text at all, other than the string which should be used in a plugin to access this command, and the warning shown in the sample below.  This command string appears in pseudo code form, similar to a C or C++ declaration.  Example:
+
+**G'MIC-GIMP command lines may not contain any spaces at all!**
+gcd_wireframe,int segments,int depth,float smooth,float distance,int color_mode
 
 ## General Help Details
 This text should be removed.  Only the links below should remain.  The final link, to other scripts by the same author, should have the URL modified as appropriate.  All other links should remain intact as-is.  
