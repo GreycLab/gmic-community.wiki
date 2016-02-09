@@ -46,7 +46,7 @@ List of scripts by their menu names which have Help pages associated with them s
 
 ##W
 
-* [Wireframe](https://github.com/dtschump/gmic-community/wiki/garagecoder's-Script-Help-Files)
+* [Wireframe](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help:-garagecoder's-Wiremap-(gcd_wiremap))
 
 ##X
 
