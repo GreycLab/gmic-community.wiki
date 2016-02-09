@@ -17,4 +17,6 @@ The various filters incorporated into the G'MIC plug-in for The GIMP is quite la
 7. Contact Email For The Author.  This is obfuscated to avoid scraping by spam bots, but will generally be obvious to the readers.  Appearance of this information is at the author's discretion.
 
 ## The Lists
-[List of Help by Authors](https://github.com/dtschump/gmic-community/wiki/G'MIC-Gimp-Help-Pages---Authors-List)
+[List of Help by Their Authors](https://github.com/dtschump/gmic-community/wiki/G'MIC-Gimp-Help-Pages---Authors-List)
+[List of Help by The Script's Internal Name](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help-Pages:-Script-Internal-Name-List)
+[List of Help by The Script's Menu Name]
