@@ -37,7 +37,7 @@ List of Authors whose scripts have Help pages associated with them so far.  This
 ##Q
 
 ##R
-* <a href="#RGB"/>RGB -- This term refers to a color code format used most image manipulation programs, and most file formats (like .gif, .jpeg, .png, etc).  The R, G, and B refer to integer values in the range of 0 to 255, which indicate "how much" Red, Green, and Blue color appear in the pixel in question.  Images of this type are said to be 24 bit images, as each byte (each integer value) represents 8 bits.  
+* <a id="RGB"/>RGB -- This term refers to a color code format used most image manipulation programs, and most file formats (like .gif, .jpeg, .png, etc).  The R, G, and B refer to integer values in the range of 0 to 255, which indicate "how much" Red, Green, and Blue color appear in the pixel in question.  Images of this type are said to be 24 bit images, as each byte (each integer value) represents 8 bits.  
 Images of this type have no transparency associated with them.
 
 ##S
