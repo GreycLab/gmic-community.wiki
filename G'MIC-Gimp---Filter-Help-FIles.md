@@ -18,6 +18,6 @@ The various filters incorporated into the G'MIC plug-in for The GIMP is quite la
 
 ## The Lists
 
-* [List of Help by The Script's Author(s)](https://github.com/dtschump/gmic-community/wiki/G'MIC-Gimp-Help-Pages---Authors-List)
+* [List of Help by The Script's Author(s)](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help-Pages:--Authors-List)
 * [List of Help by The Script's Internal Name](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help-Pages:-Script-Internal-Name-List)
 * [List of Help by The Script's Menu Name](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help-Pages:-Script-Menu-Name-List)
