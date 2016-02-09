@@ -36,9 +36,9 @@ This script calculates the 3 dimensional heights of pixels in an image based upo
 ## Input Details
 ### Black and White Modes
 The script processes a single layer in the "Black and White" "Output" modes.  It uses oversampling by reducing the image to a width equal to the "Segments" value, and uses the values of the pixels on this temporary layer, to define it's grid.  While it will work on any RGB layer, it is meant to function on a Pseudo Greyscale layer, where every pixel's Red Green and Blue value are the same.  These "Heightmaps" as they are often called provide the truest results.  
-&nbsp;&nbsp;Valid Input/Output Settings:  
-&nbsp;&nbsp;&nbsp;&nbsp;**Input**: Any except None  
-&nbsp;&nbsp;&nbsp;&nbsp;**Output**: Any
+Valid Input/Output Settings:  
+**Input**: Any except None  
+**Output**: Any
 
 ### Color Modes
 The script process it's grid the same way in this mode as it does in in the Black and White modes, until it comes to coloring them.  At that point it draws it's colorization data from a layer _BELOW_ the source layer in the layer stack. This second layer must be visible to be used by the plugin, and thus by the script.  
