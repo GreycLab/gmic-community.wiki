@@ -48,4 +48,5 @@ The script process it's grid the same way in this mode as it does in in the Blac
 Valid Input/Output Settings:  
 **Input**: Any which provide the active layer and the layer below  
 **Output**: Any
-[Help Home Page](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP---Filter-Help-FIles)&nbsp;&nbsp;&nbspt
+
+[Help Home Page](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP---Filter-Help-FIles)&nbsp;&nbsp;&nbsp;[Script Help Sorted by Author](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help-Pages:--Authors-List)
