@@ -1,4 +1,14 @@
-**Note**:  This page can be copied and pasted into a new help form the first line following this paragraph (Beginning with "\*\*Note\*\*" to the end) to serve as a general template for Help Page design.  This page's content, aside from section headers, is meant to be replaced with information relevant to the script in question.
+**Note**:  This page can be copied and pasted into a new help form the first line following this paragraph (Beginning with the second occurrence of  "\*\*Note\*\*" to the end) to serve as a general template for Help Page design.  This page's content, aside from section headers, is meant to be replaced with information relevant to the script in question.
+
+_**Most Important Thing First**_  
+Remember when writing a help file the following assumptions apply:
+
+1. This is the first time the reader has ever used The GIMP.
+2. This is the first time the reader has ever used G'MIC.
+3. This reader is not a graphic artist, programmer, or artist.
+4. This reader is not a native English speaker.
+
+By keeping the above assumptions in mind, and using language and terminology correctly, these will become the "de-facto" help pages which our users turn to.  If the documents are too technical, or fail to link to the glossary where technical information must be used, many readers will become lost, and may turn away from here, or worse yet, G'MIC.  These are not intended to be "Developer Docs", but layman's help files, like those You would expect to see in a simple text editor's help.  Educate the reader, but gently.  Don't overwhelm them!
 
 The page's name should be in the form:  
 G'MIC GIMP Help: \<author's name\>'s \<script menu name capitalized as appropriate\> (\<script name as used in a G'MIC GIMP command string\>).  
@@ -31,7 +41,7 @@ This section should contain a numbered list, with one entry per control displaye
 **etc, etc, etc** -- A brief description of what this choice would mean for the user.  Do not forget to end this section with two spaces on the end of the last line, if more lines are to follow, but not on the final line!
 
 ## Input Details
-If the script itself behaves differently depending on Input modes defined in the plugin itself, this section must exist.  This section may or may not have a general introduction, depending on the script.  Individual headers, of level 3 type, should exist for behaviour being detailed.  Said sections should include the input method appropriate to what is being explained, and which output methods can be used with it.  The sample below is taken from [garagecoder's Wiremap script help page](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help:-garagecoder's-Wiremap-(gcd_wiremap))
+If the script itself behaves differently depending on Input modes defined in the plugin itself, this section must exist.  This section may or may not have a general introduction, depending on the script.  Individual headers, of level 3 type, should exist for behaviour being detailed.  Said sections should include the input method appropriate to what is being explained, and which output methods can be used with it.  The samples below, _Black and White Modes_ and _Color Modes_ is taken from [garagecoder's Wiremap script help page](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help:-garagecoder's-Wiremap-(gcd_wiremap)) and are here as samples.  They should be removed.
 ### Black and White Modes
 The script processes a single layer in the "Black and White" "Output" modes.  It uses oversampling by reducing the image to a width equal to the "Segments" value, and uses the values of the pixels on this temporary layer, to define it's grid.  While it will work on any RGB layer, it is meant to function on a Pseudo Greyscale layer, where every pixel's Red Green and Blue value are the same.  These "Heightmaps" as they are often called provide the truest results.  
 Valid Input/Output Settings:  
@@ -48,12 +58,16 @@ Valid Input/Output Settings:
 This section is identical in form and function to the Input Details section defined above, except that it applies to Output modes of G'MIC GIMP.
 
 ## Command String
-This section needs not text at all, other than the string which should be used in a plugin to access this command, and the warning shown in the sample below.  This command string appears in pseudo code form, similar to a C or C++ declaration.  Example:
+This section needs no text at all, other than the string which should be used in a plugin to access this command, and the warning shown in the sample below (4 lines total).  This command string appears in pseudo code form, similar to a C or C++ declaration.  Remember to keep the two blank spaces on the end of the warning line, and the "representing..." line, for proper vertical placement.Example:
 
-**G'MIC-GIMP command lines may not contain any spaces at all!**
-gcd_wireframe,int segments,int depth,float smooth,float distance,int color_mode
+**G'MIC-GIMP command lines may not contain any spaces except for the one right after the script name!**  
+gcd_wireframe int,int,float,float,int  
+**representing ...**,  
+gcd_wireframe segments, depth, smoothness, distance, output
 
 ## General Help Details
-This text should be removed.  Only the links below should remain.  The final link, to other scripts by the same author, should have the URL modified as appropriate.  All other links should remain intact as-is.  
-[Help Home Page](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP---Filter-Help-FIles)&nbsp;&nbsp;&nbsp;[Script Help Sorted by Author](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help-Pages:--Authors-List)&nbsp;&nbsp;&nbsp;[Script Help Sorted by Internal Name](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help-Pages:-Script-Internal-Name-List)  
-[Script Help Sorted by Menu Name](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help-Pages:-Script-Menu-Name-List)&nbsp;&nbsp;&nbsp;[Script Help for This Author's Scripts](https://github.com/dtschump/gmic-community/wiki/garagecoder's-Script-Help-Files)
+The final link, to other scripts by the same author, should have the URL modified as appropriate.  All other links should remain intact as-is.  This text, and the empty line, should be removed.  Only the links below should remain.
+
+[Glossary](https://github.com/dtschump/gmic-community/wiki/Help-Glossary)&nbsp;&nbsp;[Help Home Page](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP---Filter-Help-FIles)  
+[Script Help Sorted by Menu Name](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help-Pages:-Script-Menu-Name-List)&nbsp;&nbsp;&nbsp;[Script Help Sorted by Internal Name](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help-Pages:-Script-Internal-Name-List)  
+[Script Help Sorted by Author](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help-Pages:--Authors-List)&nbsp;&nbsp;&nbsp;[Script Help for This Author's Scripts](https://github.com/dtschump/gmic-community/wiki/garagecoder's-Script-Help-Files)
