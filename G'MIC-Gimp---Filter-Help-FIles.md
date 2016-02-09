@@ -15,3 +15,6 @@ The various filters incorporated into the G'MIC plug-in for The GIMP is quite la
 5. An explanation of each of the script's controls;
 6. A set of links back to this page, the Author's Script List Page, The Authors List Page, Menu Name List Page, and the Internal Name List page.  These links will appear at the top and bottom of each page;
 7. Contact Email For The Author.  This is obfuscated to avoid scraping by spam bots, but will generally be obvious to the readers.  Appearance of this information is at the author's discretion.
+
+## The Lists
+[List of Help by Authors](https://github.com/dtschump/gmic-community/wiki/G'MIC-Gimp-Help-Pages---Authors-List)
