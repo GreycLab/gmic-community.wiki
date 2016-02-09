@@ -1,4 +1,6 @@
-**Note**:  This page can be copied and pasted into a new help form the first line following this paragraph (Beginning with "\*\*Note\*\*" to the end) to serve as a general template for Help Page design.  This page's content, aside from section headers, is ment to be replaced with information relavent to the script in question.
+**Note**:  This page can be copied and pasted into a new help form the first line following this paragraph (Beginning with "\*\*Note\*\*" to the end) to serve as a general template for Help Page design.  This page's content, aside from section headers, is ment to be replaced with information relevant to the script in question.
+
+The page's name should be in the form:
 
 **Note:** General information applicable to all help files can be found at the end of this page.
 ## Overview
@@ -25,7 +27,7 @@ This section should contain a numbered list, with one entry per control displaye
 **etc, etc, etc** -- A brief description of what this choice would mean for the user.  Do not forget to end this section with two spaces on the end of the last line, if more lines are to follow, but not on the final line!
 
 ## Input Details
-If the script itself behaves differently depending on Input modes defined in the plugin itself, this section must exist.  This section may or may not have a general introduction, depending on the script.  Individual headers, of level 3 type, should exist for behaviour being detailed.  Said sections should include the input method appropriate to what is being explained, and which output methods can be used with it.  The sample below is taken from 
+If the script itself behaves differently depending on Input modes defined in the plugin itself, this section must exist.  This section may or may not have a general introduction, depending on the script.  Individual headers, of level 3 type, should exist for behaviour being detailed.  Said sections should include the input method appropriate to what is being explained, and which output methods can be used with it.  The sample below is taken from [garagecoder's Wiremap script help page](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help:-garagecoder's-Wiremap-(gcd_wiremap))
 ### Black and White Modes
 The script processes a single layer in the "Black and White" "Output" modes.  It uses oversampling by reducing the image to a width equal to the "Segments" value, and uses the values of the pixels on this temporary layer, to define it's grid.  While it will work on any RGB layer, it is meant to function on a Pseudo Greyscale layer, where every pixel's Red Green and Blue value are the same.  These "Heightmaps" as they are often called provide the truest results.  
 Valid Input/Output Settings:  
