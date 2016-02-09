@@ -14,7 +14,7 @@ List of scripts by their intarnel names which have Help pages associated with th
 
 ##G
 
-* [gcd-wireframe](https://github.com/dtschump/gmic-community/wiki/garagecoder's-Script-Help-Files)
+* [gcd_wiremap](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help:-garagecoder's-Wiremap-(gcd_wiremap))
 
 ##H
 
