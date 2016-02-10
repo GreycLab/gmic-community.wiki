@@ -47,4 +47,4 @@ Valid Input/Output Settings:
 **Output**: Any
 
 [Help Home Page](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP---Filter-Help-FIles)&nbsp;&nbsp;&nbsp;[Script Help Sorted by Author](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help-Pages:--Authors-List)&nbsp;&nbsp;&nbsp;[Script Help Sorted by Internal Name](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help-Pages:-Script-Internal-Name-List)  
-[Script Help Sorted by Menu Name](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help-Pages:-Script-Menu-Name-List)&nbsp;&nbsp;&nbsp;[Script Help for This Author's Scripts](https://github.com/dtschump/gmic-community/wiki/garagecoder's-Script-Help-Files)
+[Script Help Sorted by Menu Name](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help-Pages:-Script-Menu-Name-List)&nbsp;&nbsp;&nbsp;[Script Help for This Author's Scripts](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help:-garagecoder's-Help-Index)
