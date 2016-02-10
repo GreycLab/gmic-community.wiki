@@ -14,7 +14,7 @@ List of Authors whose scripts have Help pages associated with them so far.  This
 
 ##G
 
-* [garagecoder](https://github.com/dtschump/gmic-community/wiki/garagecoder's-Script-Help-Files)
+* [garagecoder](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help:-garagecoder's-Help-Index)
 
 ##H
 
