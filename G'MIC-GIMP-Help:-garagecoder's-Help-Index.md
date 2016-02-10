@@ -45,7 +45,7 @@ Below are listed each script by the author which has an associated help file.  T
 
 ##W
 
-* Wiremap
+* [Wiremap](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help:-garagecoder's-Wiremap-%28gcd_wiremap%29)
 
 ##X
 
