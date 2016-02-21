@@ -1,6 +1,8 @@
 Below are listed each script by the author which has an associated help file.  The files are listed by their names as they appear in the menu.
 ##A
 
+* [Annular Steiner Chain Round Tiles](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help:-Samj's-Annular-Steiner-Chain-Round-Tiles-(Annular_Steiner_Chain_Round_Tile_en))
+
 ##B
 
 ##C
@@ -44,8 +46,6 @@ Below are listed each script by the author which has an associated help file.  T
 ##V
 
 ##W
-
-* [Wiremap](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help:-garagecoder's-Wiremap-%28gcd_wiremap%29)
 
 ##X
 
