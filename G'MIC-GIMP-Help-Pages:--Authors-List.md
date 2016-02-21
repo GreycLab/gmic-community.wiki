@@ -39,7 +39,9 @@ List of Authors whose scripts have Help pages associated with them so far.  This
 ##R
 
 ##S
+
 * [Samj](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help:-Samj's-Help-Index)
+
 ##T
 
 ##U
