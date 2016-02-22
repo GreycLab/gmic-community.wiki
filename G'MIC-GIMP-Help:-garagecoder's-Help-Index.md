@@ -52,3 +52,8 @@ Below are listed each script by the author which has an associated help file.  T
 ##Y
 
 ##Z
+
+##Related Pages
+[Glossary](https://github.com/dtschump/gmic-community/wiki/Help-Glossary)&nbsp;&nbsp;[Help Home Page](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP---Filter-Help-FIles)  
+[Script Help Sorted by Menu Name](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help-Pages:-Script-Menu-Name-List)&nbsp;&nbsp;&nbsp;[Script Help Sorted by Internal Name](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help-Pages:-Script-Internal-Name-List)  
+[Script Help Sorted by Author](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help-Pages:--Authors-List)
