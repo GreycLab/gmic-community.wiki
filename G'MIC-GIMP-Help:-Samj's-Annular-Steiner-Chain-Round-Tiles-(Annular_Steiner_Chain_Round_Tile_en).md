@@ -11,8 +11,6 @@ The contents of the inner circle are drawn from the layer upon which the filter 
 ## The Controls
 !["Picture of script option controls."](https://github.com/jazzon/GMIC-GIMP-Help-Files/blob/master/html/images/annular_steiner_chain_round_tiles.png)
 
-This section should contain a numbered list, with one entry per control displayed by the plugin.  Each entry should be formatted according to the data it provides.  The "Entry Name" (first bold characters of any entry), should match the name of the control in question, as it is shown in the GUI.  The entries below are the proper formats, with the "entry name" in this case indicating the nature of control it should be used with.  One or more "**Tip**:" entries can be associated with any control.
-
 1. **Dimensions pixels** -- Since the resultant layer/image is square, this value determines both the width and the height of the output.  
 **Default**: 800  
 **Range**: 256 - 1920
@@ -82,7 +80,9 @@ By default this filter modifies the active layer in place.  If the "Delete layer
 ##Feature Compatibility / Quirks
 **Layer Groups**
 
-This script can be run on a layer in a group, but if outputting new layers it ignores previous grouping and simply adds it at the top of the layer stack.  (See other notes below)
+This script can be run on a layer in a group, but the output ignores previous grouping and simply adds the resulting layer at the top of the layer stack.  (See other notes below)
+
+**Quirks**
 
 This filter does have a few quirks.
 
