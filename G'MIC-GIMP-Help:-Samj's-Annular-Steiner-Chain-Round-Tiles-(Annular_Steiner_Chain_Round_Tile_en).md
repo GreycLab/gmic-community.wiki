@@ -85,15 +85,13 @@ By default this filter modifies the active layer in place.  If the "Delete layer
 This script can be run on a layer in a group, but if outputting new layers it ignores previous grouping and simply adds it at the top of the layer stack.  (See other notes below)
 
 This filter does have a few quirks.
-**1**
 
 When run with any form of active selection, there are many issues.  The Preview is almost totally inaccurate, new layers can be empty, and more.  Selections will work if all G"MIC Input/Output settings are left to default values, but the preview will be wrong.
 
-It is best to run this filter using only the following Input/Output options and not on selections:
+It is best to run this filter using only the following Input/Output options if using a selection:
 
 1. Active(Default)
 2. In Place (Default)
-3. New Layers
 4. New Image
 
 ## Command String
