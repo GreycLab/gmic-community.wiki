@@ -1,6 +1,3 @@
-## Work In Progress
-This help file is currently being developed. 21 February, 2016  But I am currently not at the keyboard.
-
 ## Overview
 A Steiner Chain, as explained [on Wikipedia](http://en.wikipedia.org/wiki/Steiner_chain), creates a series of circles, around a central circle, whose edges all touch, but do not overlap.  These circle's edges also touch, but do not overlap, a second circle which contains all of the previous circles, including the first.
 
@@ -37,42 +34,73 @@ This section should contain a numbered list, with one entry per control displaye
 **Default**: 0.00  
 **Range**: 0.00 - 360.00
 
-1. **Numeric Data** -- A field of this type is one which accepts input from a slider, spin-control, or text entry; where said input is expected to be numeric.  Remember that this line, and all subsequent lines in a given control's entry (except for the last one) need to end with two blank spaces before You hit Enter/Return.  If they do not, proper vertical spacing will not occur.  
-**Default**: This should show the Default value displayed by the GUI, or used by the script.  Don't forget two blank spaces at the end of the line!  
-**Range**: 4 - 400 (0.1 - 1509.0)  This should represent the range of values which the script can receive for this control, and function properly.  Two forms are shown, one for floating point values, and one for integers, **one of them should be used, not both**, and the parenthesis are omitted.  Don't forget two blank spaces at the end of the line!  
-**TIP**: Information which could help the end user, either in script writing, or in GUI usage of the script, involving this control/parameter should be displayed as a tip.  Each piece of specific information should have it's own tip, and should be short and succinct, without being to technical.  Don't forget two blank spaces at the end of the line **only if there are more tips to follow**!  
+7. **Image Contour Dimensions**: -- Each of the smaller circles can have a part of their surface area filled with a sampling from the original image.  This setting determines how much of that surface area is filled in.  Values below 100.00 result in a "ring" formed around the sampled material, and the sample shown being scaled down to a smaller size.  
+**Default**: 100.00  
+**Range**: 1.00 - 100.00
 
-5. **Pick List** -- This type of entry should be used anywhere the user is prompted for a choice of "one among many".  The first part of this section should contain an overall description of what is being chosen in the selection.  The sections final characters should be  
-":  " (without the quotes), to ensure proper vertical formatting. The sections which follow this one do not need to reflect the order of the choices in the display, but need to begin with the default selection, which is so indicated as shown below. :  
-**Choice One** -- _The default setting._ A brief description of what this choice would mean for the user.  Do not forget to end this section with two spaces on the end of the last line.  
-**Choice Two** -- A brief description of what this choice would mean for the user.  Do not forget to end this section with two spaces on the end of the last line.  
-**Choice Three** -- A brief description of what this choice would mean for the user.  Do not forget to end this section with two spaces on the end of the last line.  
-**etc, etc, etc** -- A brief description of what this choice would mean for the user.  Do not forget to end this section with two spaces on the end of the last line, if more lines are to follow, but not on the final line!
+8. **Nb circles surrounding** -- The number of lesser circles to be placed around the main, inner circle.  
+**Default**: 12  
+**Range**: 3 - 180  
+**TIP** -- Smaller numbers result in larger circles.  In fact 3 - 6 results in outer circles being larger than the inner one.
+
+9. **Angle Tilt** -- This refers to the placement of the outer circles.  A run with an even number of surrounding circles results in the center of the first circle being at the position that the number 3 would occupy on a clock.  An odd number places the center between two lesser circles at this same point.  The value entered here is added as an offset to this angular position, and causes the circles to "advance on the clock" in their relative positions.  
+**Default**: 0.00  
+**Range**: 0.00 - 360.00  
+**TIP** -- By adjusting this value the circles advance in position, and this in turn will cause the "apparent" spin of the contents of the outer circles to change as well.
+
+10. **Activate colors geometric shapes** -- This setting enables and disables some colorizing of the results.  The values below this point will explain what each colorization does.  
+**Default**: Enabled
+
+11. **Contours** -- This is the color value for the filter's contour lines, if they are activated by the next setting.  These lines can represent several things, see the next entry for details.  
+**Default**: Enabled
+
+12. **Display contours** -- This selection field allows You to decide if, and or how, various contour data is rendered.  
+**No**:  No contour data is displayed in the final output.  
+**A**:  This option draws a border, in the color selected above, around each circle, including the normally non-visible outer circle.  
+**B**:  This option draws contours as A does, with the addition of ring which passes through the origin point of each of the outer circles.  
+**C**:  This option draws contours as B does, with the addition of a ring marking the point of tangency, exact point of contact, between the outer circles.  
+**D**:  This option is like C, but omits the ring through the outer circles' origin points.  
+**E**:  This option renders borders around all circles, including the non-visible outer circle, EXCEPT the inner circle.  The inner one is rendered without a border.  
+**F**:  This option renders borders around only the visible circles.  
+**G**:  This option renders borders around only the visible outer circles.
+
+13. **Circle 1** -- This color choice will create a zone of transparent color around the outer circles, which when counted from 1 being at the three-o'clock position, represent an even number.  This zone will have a width equal to 100.00 - "Image contour dimensions".  So it is a percentage of the circles diameter.  
+
+14. **Circle 2** -- This color choice will create a zone of transparent color around the outer circles, which when counted from 1 being at the three-o'clock position, represent an odd number.  This zone will have a width equal to 100.00 - "Image contour dimensions".  So it is a percentage of the circles diameter.  
+
+15. **Random Colors** -- This option overrides the colors defined in "Circle 1" and "Circle 2", and replaces them with pseudo random colors.  The colors appear to be a predefined set representing Red, Blue, Green, Yellow, Pink, Purple, Black and White.  
+**Default**:  Disabled
 
 ## Input Details
-If the script itself behaves differently depending on Input modes defined in the plugin itself, this section must exist.  This section may or may not have a general introduction, depending on the script.  Individual headers, of level 3 type, should exist for behaviour being detailed.  Said sections should include the input method appropriate to what is being explained, and which output methods can be used with it.  The samples below, _Black and White Modes_ and _Color Modes_ is taken from [garagecoder's Wiremap script help page](https://github.com/dtschump/gmic-community/wiki/G'MIC-GIMP-Help:-garagecoder's-Wiremap-(gcd_wiremap)) and are here as samples.  They should be removed.
-### Black and White Modes
-The script processes a single layer in the "Black and White" "Output" modes.  It uses oversampling by reducing the image to a width equal to the "Segments" value, and uses the values of the pixels on this temporary layer, to define it's grid.  While it will work on any RGB layer, it is meant to function on a Pseudo Greyscale layer, where every pixel's Red Green and Blue value are the same.  These "Heightmaps" as they are often called provide the truest results.  
-Valid Input/Output Settings:  
-**Input**: Any except None  
-**Output**: Any
+This filter appears to effect only a single input layer regardless of the specified input mode.  The second parameter (Defaulting to True) can be used to delete the source layer after the script has been run.  If the Output mode is "New Image", then the original image's source layer will remain un altered, but will not be present in the new image if this option is used.
 
-### Color Modes
-The script process it's grid the same way in this mode as it does in in the Black and White modes, until it comes to coloring them.  At that point it draws it's colorization data from a layer _BELOW_ the source layer in the layer stack. This second layer must be visible to be used by the plugin, and thus by the script.  
-Valid Input/Output Settings:  
-**Input**: Any which provide the active layer and the layer below  
-**Output**: Any
+If said option is set to False (unchecked), then the source layer will appear in any new image created.
 
 ##Output Details
-This section is identical in form and function to the Input Details section defined above, except that it applies to Output modes of G'MIC GIMP.
+By default this filter modifies the active layer in place.  If the "Delete layer source" is unchecked, then a new layer is added at the top of the stack.
+
+##Feature Compatibility / Quirks
+**Layer Groups**
+
+This script can be run on a layer in a group, but if outputting new layers it ignores previous grouping and simply adds it at the top of the layer stack.  (See other notes below)
+
+This filter does have a few quirks.
+**1**
+
+When run with any form of active selection, there are many issues.  The Preview is almost totally inaccurate, new layers can be empty, and more.  Selections will work if all G"MIC Input/Output settings are left to default values, but the preview will be wrong.
+
+It is best to run this filter using only the following Input/Output options and not on selections:
+
+1. Active(Default)
+2. In Place (Default)
+3. New Layers
+4. New Image
 
 ## Command String
-This section needs no text at all, other than the string which should be used in a plugin to access this command, and the warning shown in the sample below (4 lines total).  This command string appears in pseudo code form, similar to a C or C++ declaration.  Remember to keep the two blank spaces on the end of the warning line, and the "representing..." line, for proper vertical placement.Example:
-
 **G'MIC-GIMP command lines may not contain any spaces except for the one right after the script name!**  
-gcd_wireframe int,int,float,float,int  
+-Annular_Steiner_Chain_Round_Tile_en int,int,float,float,float,float,float,int,float,int,int,int,int,int,int,int,int,int,int,int,int,int,int,int
 **representing ...**,  
-gcd_wireframe segments, depth, smoothness, distance, output
+-Annular_Steiner_Chain_Round_Tile_en 800,1,20.25,20.25,88.88,4.26,42.6842,12,21.3,1,0,0,0,255,0,255,255,0,127,0,0,255,127,0
 
 ## General Help Details
 The final link, to other scripts by the same author, should have the URL modified as appropriate.  All other links should remain intact as-is.  This text, and the empty line, should be removed.  Only the links below should remain.
