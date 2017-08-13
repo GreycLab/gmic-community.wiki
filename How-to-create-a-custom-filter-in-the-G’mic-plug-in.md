@@ -15,31 +15,31 @@ All the user-defined filters that you make have to be written in one single text
 
 #### 1.2-The filter appears
 
-To appear in the plug-in, you should include a line starting by <tt>#@gimp</tt> giving your filter’s name, the command name associated with that filter and optionally, a command name to create the preview. Something like that:
+To appear in the plug-in, you should include a line starting by <tt>#@gui</tt> giving your filter’s name, the command name associated with that filter and optionally, a command name to create the preview. Something like that:
 
-    #@gimp My first filter: my_first_filter_command, my_first_filter_command_preview
+    #@gui My first filter: my_first_filter_command, my_first_filter_command_preview
 
 You can try, put it in your <tt>.gmic</tt> file, refresh the G’mic filter and it should appear at the top of the available filters.
 
 #### 1.3-The filter says something
 
-In the right part of the plug-in window, you can put text and propose different kinds of variables that can be used by the filter command. For that you need again lines beginning by <tt>#@gimp</tt>. As an example, you can paste the lines below in your <tt>.gmic</tt> file and refresh your filter.
+In the right part of the plug-in window, you can put text and propose different kinds of variables that can be used by the filter command. For that you need again lines beginning by <tt>#@gui</tt>. As an example, you can paste the lines below in your <tt>.gmic</tt> file and refresh your filter.
 
-    #@gimp My first filter: my_first_filter_command, my_first_filter_command
-    #@gimp : note = note("It is my first filter, I am so excited!")
-    #@gimp : sep = separator()
-    #@gimp : Angle = float(45,0,360)
-    #@gimp : Fill the empty space = choice("in black","like the borders","by repeating the image")
+    #@gui My first filter: my_first_filter_command, my_first_filter_command
+    #@gui : note = note("It is my first filter, I am so excited!")
+    #@gui : sep = separator()
+    #@gui : Angle = float(45,0,360)
+    #@gui : Fill the empty space = choice("in black","like the borders","by repeating the image")
 
 #### 1.4-The filter does something
 
 So far, your filter doesn’t work, If you click on apply, an error message will appear. It is because no command is called “my_first_filter_command“, it has to be created using the G’mic command line language. So, our first filter can be completed with 2 more lines to become:
 
-    #@gimp My first filter: my_first_filter_command, my_first_filter_command
-    #@gimp : note = note("It is my first filter, I am so excited!")
-    #@gimp : sep = separator()
-    #@gimp : Angle = float(45,0,360)
-    #@gimp : Fill the empty space = choice("in black","like the borders","by repeating the image")
+    #@gui My first filter: my_first_filter_command, my_first_filter_command
+    #@gui : note = note("It is my first filter, I am so excited!")
+    #@gui : sep = separator()
+    #@gui : Angle = float(45,0,360)
+    #@gui : Fill the empty space = choice("in black","like the borders","by repeating the image")
     my_first_filter_command :
       -rotate $1,$2
 
@@ -61,15 +61,15 @@ If your work is purely sequential, i.e. you apply the first filter on an image, 
 
 For example, let’s imagine that you want to assemble B&W pencil followed by Soft glow (both in the Artistic folder). To get the command lines run for those filters, the easiest way is to [run gimp from a terminal and to set the plug-in to verbose](https://sourceforge.net/p/gmic/wiki/The%20command%20line%20behind%20the%20Gimp%20plug-in/). For the 2 filters, you would get in your terminal some interesting lines like:
 
-    [gmic_gimp]./apply/ -v -99 -gimp_pencilbw 0.3,60,0,0,0
-    [gmic_gimp]./apply/ -v -99 -gimp_glow 1,0,0
+    [gmic_gimp]./apply/ -v -99 -fx_pencilbw 0.3,60,0,0,0
+    [gmic_gimp]./apply/ -v -99 -fx_glow 1,0,0
 
 Then your new filter can be written:
 
-    #@gimp BWpencil and Glow: bwpencil_glow, bwpencil_glow
+    #@gui BWpencil and Glow: bwpencil_glow, bwpencil_glow
     bwpencil_glow :
-      -gimp_pencilbw 0.3,60,0,0,0
-      -gimp_glow 1,0,0
+      -fx_pencilbw 0.3,60,0,0,0
+      -fx_glow 1,0,0
 
 And it works the same with 3, 4 and more filters.
 
@@ -77,13 +77,13 @@ And it works the same with 3, 4 and more filters.
 
 But you might have noticed (if you tried it), there is no setting proposed in the assembled filter. To add some, you need to do as explained above. Thus if you want to be able to set the size and amplitude for the *B&W pencil* and the amplitude for the *Soft glow*, you would adapt the filter this way:
 
-    #@gimp BWpencil and Glow: bwpencil_glow, bwpencil_glow
-    #@gimp : Size = float(0.3,0,5)
-    #@gimp : Amplitude for B&W pencil= float(60,0,200)
-    #@gimp : Amplitude for Soft glow = float(1,0,20)
+    #@gui BWpencil and Glow: bwpencil_glow, bwpencil_glow
+    #@gui : Size = float(0.3,0,5)
+    #@gui : Amplitude for B&W pencil= float(60,0,200)
+    #@gui : Amplitude for Soft glow = float(1,0,20)
     bwpencil_glow :
-      -gimp_pencilbw $1,$2,0,0,0
-      -gimp_glow $3,0,0
+      -fx_pencilbw $1,$2,0,0,0
+      -fx_glow $3,0,0
 
 #### 2.3-Complex assembling
 
@@ -93,13 +93,13 @@ Things become more complex when you have to deal with several images during the 
 
 So far, to call a G’mic command, you write a dash (-) followed by the command name, for example:
 
-    -gimp_pencilbw 0.3,60,0,0,0
+    -fx_pencilbw 0.3,60,0,0,0
 
 Well, if you put 2 dashes instead, G’mic processes the image the same way, but it also keeps the original. If you try the filter below, even if you set the Output mode to In place, you get your result in a new layer:
 
-    #@gimp Keep BWpencil : keep_bwpencil, keep_bwpencil
+    #@gui Keep BWpencil : keep_bwpencil, keep_bwpencil
     keep_bwpencil :
-      --gimp_pencilbw 0.3,60,0,0,0
+      --fx_pencilbw 0.3,60,0,0,0
 
 ##### 2.3.2-Dealing with several images
 
@@ -107,17 +107,17 @@ When it deals with multiple images, G’mic gives them numbers starting from 0. 
 
 If you don’t specify anything, by default, the next command apply to every images. For instance, in the next filter, <tt>Soft glow</tt> is applied to the original and to the <tt>B&W pencil</tt> processed ones.
 
-    #@gimp Keep BWpencil plus glow : keep_bwpencil_glow, keep_bwpencil_glow
+    #@gui Keep BWpencil plus glow : keep_bwpencil_glow, keep_bwpencil_glow
     keep_bwpencil_glow :
-      --gimp_pencilbw 0.3,60,0,0,0
-      -gimp_glow 1,0,0
+      --fx_pencilbw 0.3,60,0,0,0
+      -fx_glow 1,0,0
 
 But, if you paste the image number into square brackets to your command name, then the process will apply only to the specified image. Thus, if you modify the previous filter as below, the glow is only performed on the B&W pencil processed image, leaving the original untouched:
 
-    #@gimp Keep BWpencil plus glow : keep_bwpencil_glow, keep_bwpencil_glow
+    #@gui Keep BWpencil plus glow : keep_bwpencil_glow, keep_bwpencil_glow
     keep_bwpencil_glow :
-      --gimp_pencilbw 0.3,60,0,0,0
-      -gimp_glow[1] 1,0,0
+      --fx_pencilbw 0.3,60,0,0,0
+      -fx_glow[1] 1,0,0
 
 You can ask to specifically process several images by adding numbers separated by a comma. To process the first, the third and the fifth one, you would paste [0,2,4] to the command name. There is [more](https://sourceforge.net/p/gmic/wiki/Introduction%20to%20the%20G%27MIC%20command%20line%20tool%20%27gmic%27/#52-restricting-an-instruction-to-only-some-images) you might want to know about [that](https://sourceforge.net/p/gmic/wiki/About%20the%20image%20stack/).
 
@@ -125,21 +125,21 @@ You can ask to specifically process several images by adding numbers separated b
 
 This last filter seems so far unfinished to me, I feel that it could be useful to someone if the two layers obtained were composed together with some kind of <tt>Layers Multiply</tt> and if some tweaking possibilities was offered to the user. And since 2 filters were built during this tutorial, let’s place them both in the <tt>.gmic</tt> file, so that both can be used in the plug-in. The whole thing becomes then something like:
 
-    #@gimp My first filter: my_first_filter_command, my_first_filter_command
-    #@gimp : note = note("It is my first filter, I am so excited!")
-    #@gimp : sep = separator()
-    #@gimp : Angle = float(45,0,360)
-    #@gimp : Fill the empty space = choice("in black","like the borders","by repeating the image")
+    #@gui My first filter: my_first_filter_command, my_first_filter_command
+    #@gui : note = note("It is my first filter, I am so excited!")
+    #@gui : sep = separator()
+    #@gui : Angle = float(45,0,360)
+    #@gui : Fill the empty space = choice("in black","like the borders","by repeating the image")
     my_first_filter_command :
       -rotate $1,$2
 
-    #@gimp Filter tutorial : filter_tuto, filter_tuto
-    #@gimp : Size = float(0.3,0,5)
-    #@gimp : Amplitude for B&W pencil= float(60,0,200)
-    #@gimp : Amplitude for Soft glow = float(1,0,20)
+    #@gui Filter tutorial : filter_tuto, filter_tuto
+    #@gui : Size = float(0.3,0,5)
+    #@gui : Amplitude for B&W pencil= float(60,0,200)
+    #@gui : Amplitude for Soft glow = float(1,0,20)
     filter_tuto :
-      --gimp_pencilbw $1,$2,0,0,0
-      -gimp_glow[1] $3,0,0
+      --fx_pencilbw $1,$2,0,0,0
+      -fx_glow[1] $3,0,0
       -blend multiply
 
 #### 2.4-Further

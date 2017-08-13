@@ -68,18 +68,18 @@ _source_
 
 ~~~~
 :::Perl
-#@gimp Inpaint region : gimp_inpaint, gimp_inpaint_preview(0)
-#@gimp : Smooth inpaint = bool(true)
-#@gimp : Global iterations = int(10,1,30)
-#@gimp : Local iterations = int(10,1,30)
-#@gimp : Time step = float(20,5,50)
-#@gimp : Gradient smoothness = float(0.7,0,5)
-#@gimp : Tensor smoothness = float(1.2,0,5)
-#@gimp : note = note("<small><b>Note:</b>
-#@gimp : This filter tries to reconstruct the content of image regions.
-#@gimp : The inpainted region is defined as a white area in the top layer.
-#@gimp : </small>")
-#@gimp : sep = separator(), note = note("<small>Author: <i>David Tschumperl&#233;</i>.      Latest update: <i>2010/12/29</i>.</small>")
+#@gui Inpaint region : gimp_inpaint, gimp_inpaint_preview(0)
+#@gui : Smooth inpaint = bool(true)
+#@gui : Global iterations = int(10,1,30)
+#@gui : Local iterations = int(10,1,30)
+#@gui : Time step = float(20,5,50)
+#@gui : Gradient smoothness = float(0.7,0,5)
+#@gui : Tensor smoothness = float(1.2,0,5)
+#@gui : note = note("<small><b>Note:</b>
+#@gui : This filter tries to reconstruct the content of image regions.
+#@gui : The inpainted region is defined as a white area in the top layer.
+#@gui : </small>")
+#@gui : sep = separator(), note = note("<small>Author: <i>David Tschumperl&#233;</i>.      Latest update: <i>2010/12/29</i>.</small>")
 gimp_inpaint :
   -if {@#==1} -return -endif
   -if $1 -inpaint_flow $2,$3,$4,$5%,$6% -c 0,255 -else -inpaint[^0] [0] -endif

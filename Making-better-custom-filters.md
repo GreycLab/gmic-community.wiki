@@ -9,7 +9,7 @@ Here, it is supposed that you read the previous article, [How to create a custom
 
 You can specify what should be the default zoom for your preview by pasting a float number between parenthesis to the preview command at the first line end of your custom filter. Ex:
 
-    #@gimp Better Filter  : better_filter, better_filter_preview(0)
+    #@gui Better Filter  : better_filter, better_filter_preview(0)
 
 (0) means 1:1 preview, (1) means previewing the whole image, (2) means 1/2 image and so on…
 
@@ -22,12 +22,12 @@ You must have seen that some filters propose a split preview, so you can accurat
 
 The filter from the previous article would become:
 
-    #@gimp Better Filter  : better_filter, better_filter_preview(0)
-    #@gimp : Size = float(0.3,0,5)
-    #@gimp : Amplitude for B&W pencil= float(60,0,200)
-    #@gimp : Amplitude for Soft glow = float(1,0,20)
-    #@gimp : sep = separator()
-    #@gimp : Preview type = choice("Full","Forward horizontal","Forward vertical","Backward horizontal","Backward vertical")
+    #@gui Better Filter  : better_filter, better_filter_preview(0)
+    #@gui : Size = float(0.3,0,5)
+    #@gui : Amplitude for B&W pencil= float(60,0,200)
+    #@gui : Amplitude for Soft glow = float(1,0,20)
+    #@gui : sep = separator()
+    #@gui : Preview type = choice("Full","Forward horizontal","Forward vertical","Backward horizontal","Backward vertical")
     better_filter :
       --gimp_pencilbw $1,$2,0,0,0
       -gimp_glow[1] $3,0,0
@@ -52,11 +52,11 @@ This is because the `-gimp_pencilbw` and the `-compose_multiply` commands are ap
 
 For that, you create a `-repeat ... -done` loop that runs as many times as you have layers. Then, inside that loop, you isolate the layer that has to be processed this time with a `-local ... -endlocal` block. The filter then becomes:
 
-    #@gimp Better Filter  : better_filter, better_filter_preview(0)
-    #@gimp : Size = float(0.3,0,5)
-    #@gimp : Amplitude for B&W pencil= float(60,0,200)
-    #@gimp : Amplitude for Soft glow = float(1,0,20)
-    #@gimp : sep = separator(), Preview type = choice("Full","Forward horizontal","Forward vertical","Backward horizontal","Backward vertical")
+    #@gui Better Filter  : better_filter, better_filter_preview(0)
+    #@gui : Size = float(0.3,0,5)
+    #@gui : Amplitude for B&W pencil= float(60,0,200)
+    #@gui : Amplitude for Soft glow = float(1,0,20)
+    #@gui : sep = separator(), Preview type = choice("Full","Forward horizontal","Forward vertical","Backward horizontal","Backward vertical")
     better_filter :
       -repeat @# -local[$>]
         --gimp_pencilbw $1,$2,0,0,0
@@ -76,10 +76,10 @@ Only one layer enter the `-local[$>] ... -endlocal` block, and inside that block
 
 Having many custom filters in your `.gmic` file can create a mess in your plug-in window. To sort out that, you can create directories! The next line means : “everything that follows will be placed in the directory called: My Directory”
 
-    #@gimp My Directory
+    #@gui My Directory
 
 Whereas that one means : “everything that follows will be in the parent directory”
 
-    #@gimp _
+    #@gui _
 
 So put the first one at the top of your `.gmic` file and the second one at the bottom and things are sorted out.
