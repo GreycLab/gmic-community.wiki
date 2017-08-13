@@ -108,7 +108,7 @@ Au point où on en est, ce filtre me semble non-fini. J'ai l'impression qu'il po
     filtre_tuto :
       --fx_pencilbw $1,$2,0,0,0
       -fx_glow[1] $3,0,0
-      -compose_multiply
+      -blend multiply
 #### 2.4-Pour aller plus loin
 Puisque qu'il s'agit de programmation, il est probable que vous rencontriez quelques bugs. Pour debugger, penser à régler les <code>Messages de sortie</code> sur <code>Mode verbeux</code> ou <code>Très verbeux</code>. Et ne restez pas bloqués seuls <a title="one active forum" href="http://www.flickr.com/groups/gmic/">venez trouver inspiration et aide et partager ce que vous avez fait</a>.
 Une fois que vous aurez un peu jouer, vous voudrez peut-être apprendre <a title="Making better filtres" href="https://sourceforge.net/p/gmic/wiki/Making%20better%20custom%20filters">quelques trucs en plus</a>.
