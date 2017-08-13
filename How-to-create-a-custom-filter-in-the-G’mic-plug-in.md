@@ -82,8 +82,8 @@ But you might have noticed (if you tried it), there is no setting proposed in th
     #@gui : Amplitude for B&W pencil= float(60,0,200)
     #@gui : Amplitude for Soft glow = float(1,0,20)
     bwpencil_glow :
-      -fx_pencilbw $1,$2,0,0,0
-      -fx_glow $3,0,0
+        -fx_pencilbw  $1,$2,0,0,0
+        -fx_glow $3,0,0    
 
 #### 2.3-Complex assembling
 
@@ -140,7 +140,7 @@ This last filter seems so far unfinished to me, I feel that it could be useful t
     filter_tuto :
       --fx_pencilbw $1,$2,0,0,0
       -fx_glow[1] $3,0,0
-      -blend multiply
+      -fx_blend multiply
 
 #### 2.4-Further
 
