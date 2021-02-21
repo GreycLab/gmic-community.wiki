@@ -1,7 +1,7 @@
 The goal of this page is to explore in more detail some problems with Summed Area Table (SAT) based box filtering. Contributions to this are of course welcome. Image locations are assumed as (0,0) = top left.
 
 ## Boundary Handling
-It is not obvious how to simulate [Neumann boundary conditions](https://en.wikipedia.org/wiki/Neumann_boundary_condition) when using a 2D SAT box filter. Without this, the edges of a blurred image will not appear correct. A desirable solution would leave the standard box sum computation as intact as possible: S(x1,y1) - S(x1,y0) - S(x0,y1) + S(x0,y0), while also keeping boundary comparisons to a minimum.
+It is not obvious how to simulate [Neumann boundary conditions](https://en.wikipedia.org/wiki/Neumann_boundary_condition) when using a 2D SAT box filter. Without this, the edges of a blurred image will not appear correct - although that can also be achieved with reduced windows at the edges. A desirable solution would leave the standard box sum computation as intact as possible: S(x1,y1) - S(x1,y0) - S(x0,y1) + S(x0,y0), while also keeping boundary comparisons to a minimum.
 
 If the windows are centred this is achievable, while still allowing per-pixel window dimensions. The starting point is to define two functions T(x,y) and B(x,y) which can extrapolate the summed area past the top and bottom boundaries respectively (but _not_ left and right edges). Then we use knowledge of which boundaries each of the four sums can pass, to define and extrapolate each of those (to minimise number of comparisons per function). Using the ternary operator:
 
