@@ -83,5 +83,11 @@ Iterate over all pixels in the target image:
     
     q(x,y) = sum_pixel / sum_weights
 
+Alternative Scaling Method
+--------------------------
+The final scaling step can also be done using existing bilinear scaling routines.
+Simply scale both images (original, variance) to the desired size, then divide them:
+
+`p(x,y) = p(x,y) / v(x,y)`
 
 
