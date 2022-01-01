@@ -1,6 +1,3 @@
-Variance Weighted Bilinear Scaling
-==================================
-
 A simple edge-smoothing adjustment to bilinear interpolation.
 This article aims to describe the algorithm in a plain language manner;
 clarity will be favoured over efficiency.
