@@ -87,7 +87,7 @@ Alternative Scaling Method
 --------------------------
 The final scaling step can also be done using existing bilinear scaling routines:
 
-- Multiply the first image by the second: `p(x,y) = p(x,y) * v(x,y)`
+- Multiply the original image by the variance image: `p(x,y) = p(x,y) * v(x,y)`
 - Scale both images using standard bilinear interpolation
 - Combine the images by division: `p(x,y) = p(x,y) / v(x,y)`
 
