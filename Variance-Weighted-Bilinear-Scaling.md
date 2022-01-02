@@ -85,9 +85,10 @@ Iterate over all pixels in the target image:
 
 Alternative Scaling Method
 --------------------------
-The final scaling step can also be done using existing bilinear scaling routines.
-Simply scale both images (original, variance) to the desired size, then divide them:
+The final scaling step can also be done using existing bilinear scaling routines:
 
-`p(x,y) = p(x,y) / v(x,y)`
+- Multiply the first image by the second: `p(x,y) = p(x,y) * v(x,y)`
+- Scale both images using standard bilinear interpolation
+- Combine the images by division: `p(x,y) = p(x,y) / v(x,y)`
 
 
