@@ -46,8 +46,8 @@ Patch Variance Image
 
 - Compute the reciprocal of the image: `p(x,y) = 1 / p(x,y)`
 
-Finally, if the input is a multi-channel image (e.g. RGB), then the values must be
-summed or averaged to produce a single channel output:
+Note: if the input is a multi-channel image (e.g. RGB), then the values must be
+summed or averaged to produce a single channel output. It is suggested this is done immediately after combining by difference:
 
 `q(x,y) = R(x,y) + G(x,y) + B(x,y)`
 
