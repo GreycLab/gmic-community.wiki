@@ -55,3 +55,13 @@ If you want to apply your command in another order, you have to play with the im
 or
 
     gmic A.png B.png move[1] 0 append[1,0] y
+
+### 5.Shortcuts and names
+
+In the more recent G'mic versions, there's a shorthand syntax for [-1], [-2] and [-3]. Instead, you may now use between one and three dots. A single dot refers to [-1] and so on:
+
+    gmic A.png B.png mirror.. x mirror. y
+
+Another very useful feature is ability to assign and refer to images by name:
+
+    gmic A.png B.png name[0] first name[1] second mirror[first] x mirror[second] y
